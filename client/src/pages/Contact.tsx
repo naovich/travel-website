@@ -1,5 +1,8 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import HeroSection from "@/components/HeroSection";
 import { Mail, Phone, MapPin, Clock } from "lucide-react";
 import { useState } from "react";
 
@@ -17,7 +20,7 @@ export default function Contact() {
     setFormData(prev => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     console.log("Form submitted:", formData);
     alert("Thank you for your message! We'll get back to you soon.");
@@ -26,40 +29,14 @@ export default function Contact() {
 
   return (
     <div className="min-h-screen bg-white flex flex-col items-center overflow-x-hidden font-['Inter']">
-      {/* Header */}
-      <header className="w-full max-w-[1440px] px-4 md:px-[120px] py-8 flex justify-between items-center">
-        <a href="/" className="flex items-center gap-1 hover:opacity-80">
-          <span className="text-black text-2xl font-bold font-['Golos_Text']">Travel</span>
-          <span className="text-black text-2xl font-bold">✈</span>
-        </a>
-        
-        <nav className="hidden md:flex items-center gap-12">
-          <div className="flex items-center gap-6">
-            <a href="/" className="text-black text-xl font-medium font-['Golos_Text'] hover:font-bold">Home</a>
-            <a href="/tours" className="text-black text-xl font-medium font-['Golos_Text'] hover:font-bold">Tours</a>
-            <a href="/destinations" className="text-black text-xl font-medium font-['Golos_Text'] hover:font-bold">Destinations</a>
-            <a href="/about" className="text-black text-xl font-medium font-['Golos_Text'] hover:font-bold">About Us</a>
-            <a href="/contact" className="text-black text-xl font-bold font-['Golos_Text']">Contact</a>
-          </div>
-        </nav>
-
-        <div className="hidden md:flex items-center gap-6">
-          <span className="text-black text-xl font-medium font-['Golos_Text'] cursor-pointer">Log in</span>
-          <Button className="h-10 px-6 bg-black rounded-xl hover:bg-gray-800 text-white text-xl font-medium font-['Golos_Text']">
-            Sign up
-          </Button>
-        </div>
-      </header>
+      <Header />
 
       {/* Hero Section */}
-      <section className="w-full bg-gradient-to-r from-red-600 to-red-400 py-20 px-4">
-        <div className="max-w-[1200px] mx-auto text-center text-white">
-          <h1 className="text-5xl font-bold font-['Golos_Text'] mb-4">Get In Touch</h1>
-          <p className="text-xl opacity-90 max-w-2xl mx-auto">
-            Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.
-          </p>
-        </div>
-      </section>
+      <HeroSection 
+        title="Get In Touch"
+        description="Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible."
+        bgColor="bg-gradient-to-r from-red-600 to-red-400"
+      />
 
       {/* Contact Section */}
       <section className="w-full max-w-[1200px] px-4 md:px-[120px] py-[60px]">
@@ -242,45 +219,7 @@ export default function Contact() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="w-full bg-black text-white py-[60px] px-4 md:px-[120px]">
-        <div className="max-w-[1200px] mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-10 border-t border-white/10 pt-16">
-            <div className="flex flex-col gap-4">
-              <span className="text-white text-xl font-bold font-['Golos_Text']">Travel Agency</span>
-              <p className="text-white text-xs opacity-60">Your trusted travel partner for unforgettable adventures.</p>
-            </div>
-            <div className="flex flex-col gap-4">
-              <h3 className="text-white text-base font-bold font-['Golos_Text']">Quick Links</h3>
-              <div className="flex flex-col gap-2">
-                <a href="/tours" className="text-white text-xs opacity-60 hover:opacity-100">Tours</a>
-                <a href="/destinations" className="text-white text-xs opacity-60 hover:opacity-100">Destinations</a>
-                <a href="/about" className="text-white text-xs opacity-60 hover:opacity-100">About Us</a>
-                <a href="/contact" className="text-white text-xs opacity-60 hover:opacity-100">Contact</a>
-              </div>
-            </div>
-            <div className="flex flex-col gap-4">
-              <h3 className="text-white text-base font-bold font-['Golos_Text']">Company</h3>
-              <div className="flex flex-col gap-2">
-                <a href="#" className="text-white text-xs opacity-60 hover:opacity-100">Blog</a>
-                <a href="#" className="text-white text-xs opacity-60 hover:opacity-100">Careers</a>
-                <a href="#" className="text-white text-xs opacity-60 hover:opacity-100">Privacy Policy</a>
-                <a href="#" className="text-white text-xs opacity-60 hover:opacity-100">Terms</a>
-              </div>
-            </div>
-            <div className="flex flex-col gap-4">
-              <h3 className="text-white text-base font-bold font-['Golos_Text']">Contact</h3>
-              <div className="flex flex-col gap-2">
-                <p className="text-white text-xs opacity-60">(858) 577-3477</p>
-                <p className="text-white text-xs opacity-60">info@travelagency.com</p>
-              </div>
-            </div>
-          </div>
-          <div className="mt-16 text-center">
-            <span className="text-white text-[10px] opacity-40">©Copyright Travel Agency 2024. All rights reserved.</span>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }
