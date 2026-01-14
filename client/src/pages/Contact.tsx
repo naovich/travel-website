@@ -38,9 +38,9 @@ export default function Contact() {
         bgColor="bg-gradient-to-r from-red-600 to-red-400"
       />
 
-      {/* Contact Section */}
-      <section className="w-full max-w-[1200px] px-4 md:px-[120px] py-[60px]">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+       {/* Contact Info Section */}
+      <section className="w-full max-w-[1200px] px-4 sm:px-8 md:px-[120px] py-8 md:py-[60px]">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
           {/* Contact Info Cards */}
           <div className="bg-white rounded-[20px] p-8 shadow-lg hover:shadow-xl transition-shadow text-center">
             <div className="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">

@@ -75,8 +75,8 @@ export default function Destinations() {
       />
 
       {/* Destinations Grid */}
-      <section className="w-full max-w-[1440px] px-4 md:px-[120px] py-[60px]">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <section className="w-full max-w-[1440px] px-4 sm:px-8 md:px-[120px] py-8 md:py-[60px]">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
           {destinations.map((destination) => (
             <a key={destination.id} href="/tours" className="contents">
               <DestinationCard {...destination} />

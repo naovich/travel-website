@@ -162,12 +162,12 @@ export default function Tours() {
       />
 
       {/* Filter Section */}
-      <section className="w-full max-w-[1440px] px-4 md:px-[120px] py-12 flex flex-wrap gap-4 justify-center">
+      <section className="w-full max-w-[1440px] px-4 sm:px-8 md:px-[120px] py-6 md:py-12 flex flex-wrap gap-2 md:gap-4 justify-center">
         {filterButtons.map((filter) => (
           <button
             key={filter.value}
             onClick={() => setActiveFilter(filter.value)}
-            className={`px-6 py-2 rounded-full font-semibold transition-all ${
+            className={`px-4 md:px-6 py-2 text-sm md:text-base rounded-full font-semibold transition-all ${
               activeFilter === filter.value
                 ? "bg-blue-600 text-white shadow-lg"
                 : "bg-gray-200 text-black hover:bg-gray-300"
@@ -175,8 +175,7 @@ export default function Tours() {
           >
             {filter.label}
           </button>
-        ))}
-      </section>
+        ))}      </section>
 
       {/* Tours Count */}
       <section className="w-full max-w-[1440px] px-4 md:px-[120px] py-4">
@@ -186,9 +185,9 @@ export default function Tours() {
       </section>
 
       {/* Tours Grid */}
-      <section className="w-full max-w-[1440px] px-4 md:px-[120px] py-12">
+      <section className="w-full max-w-[1440px] px-4 sm:px-8 md:px-[120px] py-6 md:py-12">
         {filteredTours.length > 0 ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
             {filteredTours.map((tour) => (
               <TourCard key={tour.id} {...tour} />
             ))}

@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { useLocation } from "wouter";
+import MobileMenu from "./MobileMenu";
 
 export default function Header() {
   const [location] = useLocation();
@@ -58,13 +59,16 @@ export default function Header() {
         </div>
       </nav>
 
-      <div className="hidden md:flex items-center gap-6">
-        <span className="text-black text-xl font-medium font-['Golos_Text'] cursor-pointer hover:opacity-70 transition-opacity">
-          Log in
-        </span>
-        <Button className="h-10 px-6 bg-black rounded-xl hover:bg-gray-800 text-white text-xl font-medium font-['Golos_Text']">
-          Sign up
-        </Button>
+      <div className="flex items-center gap-6">
+        <div className="hidden md:flex items-center gap-6">
+          <span className="text-black text-xl font-medium font-['Golos_Text'] cursor-pointer hover:opacity-70 transition-opacity">
+            Log in
+          </span>
+          <Button className="h-10 px-6 bg-black rounded-xl hover:bg-gray-800 text-white text-xl font-medium font-['Golos_Text']">
+            Sign up
+          </Button>
+        </div>
+        <MobileMenu />
       </div>
     </header>
   );
