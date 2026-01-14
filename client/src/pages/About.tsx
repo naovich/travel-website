@@ -138,9 +138,11 @@ export default function About() {
           <p className="text-lg opacity-90 mb-8 max-w-2xl mx-auto">
             Start your journey with us today and become part of a global community of travelers.
           </p>
-          <Button className="bg-white text-purple-600 hover:bg-gray-100 font-bold px-8 py-3 rounded-lg">
-            Get Started
-          </Button>
+          <a href="/tours">
+            <Button className="bg-white text-purple-600 hover:bg-gray-100 font-bold px-8 py-3 rounded-lg">
+              Get Started
+            </Button>
+          </a>
         </div>
       </section>
 

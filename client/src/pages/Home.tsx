@@ -46,9 +46,11 @@ export default function Home() {
                   <option>4 guests, 2 rooms</option>
                 </select>
               </div>
-              <Button className="bg-black hover:bg-gray-800 text-white px-8 py-3 rounded-lg font-semibold">
-                Search
-              </Button>
+          <a href="/tours" className="contents">
+            <Button className="bg-black hover:bg-gray-800 text-white px-8 py-3 rounded-lg font-semibold">
+              Search
+            </Button>
+          </a>
             </div>
           </div>
         </div>
@@ -128,10 +130,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Top Destinations Carousel */}
+      {/* Top Tours Carousel */}
       <section className="w-full max-w-[1440px] px-4 md:px-[120px] py-[60px]">
         <div className="mb-12">
-          <h2 className="text-4xl font-bold font-['Golos_Text'] mb-2">Top Destinations</h2>
+          <h2 className="text-4xl font-bold font-['Golos_Text'] mb-2">Top Tours</h2>
           <p className="text-black opacity-60">Discover our most popular travel packages</p>
         </div>
 
@@ -182,7 +184,7 @@ export default function Home() {
 
         <div className="text-center mt-12">
           <a href="/tours" className="text-black font-bold font-['Golos_Text'] hover:opacity-70 transition-opacity">
-            All Destinations →
+            All Tours →
           </a>
         </div>
       </section>
@@ -227,9 +229,11 @@ export default function Home() {
           <p className="text-lg opacity-90 mb-8 max-w-2xl mx-auto">
             Start your journey today and discover amazing destinations around the world.
           </p>
-          <Button className="bg-white text-blue-600 hover:bg-gray-100 font-bold px-8 py-3 rounded-lg">
-            Browse Tours
-          </Button>
+          <a href="/tours">
+            <Button className="bg-white text-blue-600 hover:bg-gray-100 font-bold px-8 py-3 rounded-lg">
+              Browse Tours
+            </Button>
+          </a>
         </div>
       </section>
 

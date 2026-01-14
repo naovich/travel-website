@@ -78,7 +78,9 @@ export default function Destinations() {
       <section className="w-full max-w-[1440px] px-4 md:px-[120px] py-[60px]">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {destinations.map((destination) => (
-            <DestinationCard key={destination.id} {...destination} />
+            <a key={destination.id} href="/tours" className="contents">
+              <DestinationCard {...destination} />
+            </a>
           ))}
         </div>
       </section>
@@ -123,9 +125,11 @@ export default function Destinations() {
           <p className="text-lg opacity-90 mb-8 max-w-2xl mx-auto">
             Contact our travel specialists to create a customized itinerary for your dream destination.
           </p>
-          <Button className="bg-white text-emerald-600 hover:bg-gray-100 font-bold px-8 py-3 rounded-lg">
-            Contact Us Today
-          </Button>
+          <a href="/contact">
+            <Button className="bg-white text-emerald-600 hover:bg-gray-100 font-bold px-8 py-3 rounded-lg">
+              Contact Us Today
+            </Button>
+          </a>
         </div>
       </section>
 
